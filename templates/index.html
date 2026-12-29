@@ -1,0 +1,96 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🎮 Tic-Tac-Toe</h1>
+        <p>Challenge your friends or play against the computer!</p>
+    </header>
+
+    <section class="mode-section">
+        <h2>Choose Game Mode</h2>
+
+        <div class="mode-buttons">
+            <button class="mode-btn active" id="twoMode"
+                    onclick="selectMode('two')">
+                Player vs Player
+            </button>
+
+            <button class="mode-btn" id="computerMode"
+                    onclick="selectMode('computer')">
+                Player vs Computer
+            </button>
+        </div>
+
+        <div class="name-inputs">
+            <input type="text" id="nameX"
+                   placeholder="Enter Player 1 name"
+                   maxlength="15">
+
+            <input type="text" id="nameO"
+                   placeholder="Enter Player 2 name"
+                   maxlength="15">
+        </div>
+
+        <button class="start-btn" onclick="startGame()">
+            START GAME
+        </button>
+    </section>
+
+    <section class="scoreboard">
+        <div class="score-card">
+            <h3 id="playerX">Player 1 (X)</h3>
+            <p id="scoreX">0</p>
+        </div>
+
+        <div class="score-card">
+            <h3>Draws</h3>
+            <p id="scoreDraw">0</p>
+        </div>
+
+        <div class="score-card">
+            <h3 id="playerO">Player 2 (O)</h3>
+            <p id="scoreO">0</p>
+        </div>
+    </section>
+
+    <section class="game-section">
+        <h2 id="status">Enter names and start the game!</h2>
+
+        <div class="board">
+            <button class="cell" data-index="0" disabled></button>
+            <button class="cell" data-index="1" disabled></button>
+            <button class="cell" data-index="2" disabled></button>
+            <button class="cell" data-index="3" disabled></button>
+            <button class="cell" data-index="4" disabled></button>
+            <button class="cell" data-index="5" disabled></button>
+            <button class="cell" data-index="6" disabled></button>
+            <button class="cell" data-index="7" disabled></button>
+            <button class="cell" data-index="8" disabled></button>
+        </div>
+
+        <p id="message">Your game will appear here.</p>
+
+        <button class="restart-btn" onclick="resetGame()">
+            🔄 Restart Game
+        </button>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ using Python, Flask and JavaScript</p>
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

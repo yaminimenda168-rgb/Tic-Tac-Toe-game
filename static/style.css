@@ -1,0 +1,235 @@
+ 
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6ff;
+    color: #26324a;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Header */
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #5146c8;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #78839a;
+}
+
+/* Game Mode Section */
+.mode-section,
+.game-section {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.mode-section h2 {
+    margin-bottom: 18px;
+}
+
+.mode-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.mode-btn {
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #edf0fa;
+    color: #5146c8;
+    font-weight: bold;
+}
+
+.mode-btn.active {
+    background: #5146c8;
+    color: white;
+}
+
+/* Player Name Inputs */
+.name-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.name-inputs input {
+    padding: 12px;
+    border: 1px solid #dce0f0;
+    border-radius: 10px;
+    background: #f9faff;
+    color: #26324a;
+    font-size: 14px;
+    width: 200px;
+    outline: none;
+}
+
+.name-inputs input:focus {
+    border-color: #5146c8;
+}
+
+/* Start Game Button */
+.start-btn {
+    padding: 12px 25px;
+    margin-top: 18px;
+    border-radius: 10px;
+    background: #5146c8;
+    color: white;
+    font-weight: bold;
+}
+
+.start-btn:hover {
+    background: #3930a5;
+}
+
+/* Scoreboard */
+.scoreboard {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.score-card {
+    flex: 1;
+    background: white;
+    padding: 18px 8px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.score-card h3 {
+    font-size: 14px;
+    color: #78839a;
+}
+
+.score-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #5146c8;
+    margin-top: 10px;
+}
+
+/* Game Section */
+.game-section h2 {
+    margin-bottom: 20px;
+    color: #5146c8;
+}
+
+/* Tic Tac Toe Board */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 350px;
+    margin: auto;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background: #f0f2ff;
+    border-radius: 14px;
+    font-size: 45px;
+    font-weight: bold;
+    color: #5146c8;
+}
+
+.cell:hover:enabled {
+    background: #e2e5ff;
+    transform: scale(1.03);
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.cell.o {
+    color: #ef8b62;
+}
+
+/* Game Message */
+#message {
+    color: #78839a;
+    margin: 20px 0;
+    min-height: 20px;
+}
+
+/* Restart Button */
+.restart-btn {
+    padding: 13px 25px;
+    background: #5146c8;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.restart-btn:hover {
+    background: #3930a5;
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    color: #929bb0;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 450px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .mode-btn {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .cell {
+        font-size: 35px;
+    }
+
+    .score-card h3 {
+        font-size: 12px;
+    }
+
+    .name-inputs input {
+        width: 100%;
+    }
+
+    .scoreboard {
+        gap: 8px;
+    }
+}
